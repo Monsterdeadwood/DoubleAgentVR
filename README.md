@@ -11,18 +11,22 @@
 - **Stereo and head tracking** bring the Xbox campaign into an OpenXR headset.
 - **Motion controllers** move Sam’s hands and aim his weapon. The HUD sits on the wrist.
 - **OPSAT in VR** opens on a curved screen. Tilt the right stick down, use **A** to select and **B** to go back.
-- **Three hand models** are available in the launcher. Choose **Original Xbox**, **Reworked VR**, or **PC Iceland**. The last option imports the winter arms from a supported GOG PC installation.
+- **Three hand models** are available in the launcher. Choose **Original Xbox**, **Reworked VR**, or **PC Iceland**. The PC Iceland arms are included with the mod.
+- **Recenter from the controller.** Tap left Menu to recenter the open screen or tracking during a mission. Hold Menu to pause.
+- **Head-directed turning.** When you walk or aim, Sam’s body follows horizontal head turns past 16°. The right stick also turns him.
 
 ![The launcher’s hand-model selector with three illustrated choices](assets/hand-models.png)
 
 ## Install and play
 
-1. Download `DoubleAgentVR_Launcher_0.1.8.exe` from the release. The ZIP also works. Extract it and open `RUN.bat`.
+1. Download `DoubleAgentVR_Launcher_0.1.12.exe` from the release. The ZIP also works. Extract it and open `RUN.bat`.
 2. Select your original Xbox *Double Agent* disc image (ISO or XISO). The launcher also accepts supported archives containing the image. For a split RAR, select part 1 with all volumes in the same folder.
 3. Let the launcher download the verified V4 tools and prepare the game from your disc. First setup needs internet and space for the imported disc and generated game files.
 4. Start your PC headset’s OpenXR runtime and click **PLAY VR**.
 
-You’ll need 64-bit Windows, a PCVR headset with an active OpenXR runtime, and your own copy of the original Xbox game. The GOG PC copy is used only for the optional **PC Iceland** arms. Existing installations can reuse their imported disc and saves.
+You’ll need 64-bit Windows, a PCVR headset with an active OpenXR runtime, and your own copy of the original Xbox game. The current launcher includes VR mod **0.1.7**. Existing players can use **Updates** to download the launcher and mod separately while keeping their imported disc and saves.
+
+**PLAY VR** applies the graphics preset with 8192 shadow maps, softer shadow filtering, extended light distance, GTAO, TAA and 16× texture filtering.
 
 ## Huge thanks to the Chaos Theory VR developers
 
