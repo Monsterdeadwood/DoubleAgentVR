@@ -1,2 +1,39 @@
-# DoubleAgentVR
-OpenXR PCVR mod and launcher for the original Xbox Splinter Cell: Double Agent V2 campaign, built on SCDA-XBERecomp.
+# Splinter Cell Double Agent VR
+
+**Step into Sam Fisher’s boots in the original Xbox campaign.** An OpenXR PCVR mod for *Splinter Cell: Double Agent V2*, built on the native Windows recompilation of the Xbox game.
+
+**[Download the Windows launcher](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/latest)** · [Report a playtest issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues)
+
+![Double Agent VR in Iceland, with Sam’s hands and shadow visible on the ice](assets/double-agent-vr.jpg)
+
+## The VR playtest
+
+- **Stereo and head tracking** bring the Xbox campaign into an OpenXR headset.
+- **Motion controllers** move Sam’s hands and aim his weapon. The HUD sits on the wrist.
+- **OPSAT in VR** opens on a curved screen. Tilt the right stick down, use **A** to select and **B** to go back.
+- **Three hand models** are available in the launcher. Choose **Original Xbox**, **Reworked VR**, or **PC Iceland**. The last option imports the winter arms from a supported GOG PC installation.
+
+![The launcher’s hand-model selector with three illustrated choices](assets/hand-models.png)
+
+## Install and play
+
+1. Download `DoubleAgentVR_Launcher_0.1.8.exe` from the release. The ZIP also works. Extract it and open `RUN.bat`.
+2. Select your original Xbox *Double Agent* disc image (ISO or XISO). The launcher also accepts supported archives containing the image. For a split RAR, select part 1 with all volumes in the same folder.
+3. Let the launcher download the verified V4 tools and prepare the game from your disc. First setup needs internet and space for the imported disc and generated game files.
+4. Start your PC headset’s OpenXR runtime and click **PLAY VR**.
+
+You’ll need 64-bit Windows, a PCVR headset with an active OpenXR runtime, and your own copy of the original Xbox game. The GOG PC copy is used only for the optional **PC Iceland** arms. Existing installations can reuse their imported disc and saves.
+
+## Huge thanks to the Chaos Theory VR developers
+
+> I learned a lot from the people who brought *Chaos Theory* to VR. Studying your work saved me a huge amount of time and helped me get *Double Agent VR* to playtesting much sooner. Thank you for sharing your work and making it possible to learn from the details.
+
+- **slick (IAmFarb)** for the single-player *Chaos Theory* VR mod. Your work on controller input, Sam’s hands and rendering both eyes in the same game tick gave me a reference for the campaign. [SCCT VR on GitHub](https://github.com/IAmFarb/SCCT-VR)
+- **damian3k and contributors** for the *Chaos Theory* multiplayer VR mod, including **Michiel Huiskens (mic79)** for head culling in v0.8.5. Your work on stereo projection, visibility and the HUD sped up my investigation of those systems in *Double Agent*. [SCCT Versus VR on GitHub](https://github.com/damian3k/scct-versus-vr) · [mic79 on GitHub](https://github.com/mic79)
+- **TGP482, Joshhhuaaa and the SCDA-XBERecomp contributors** for the native Windows port of the Xbox game that *Double Agent VR* builds on. [SCDA-XBERecomp on GitHub](https://github.com/TGP482/SCDA-XBERecomp)
+
+## Playtest feedback
+
+This is an early campaign build. If you hit a problem, include your mission, headset, OpenXR runtime and what you were doing. The launcher’s **Send to Discord** button makes a local diagnostics ZIP you can attach to your report. [Open an issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues/new)
+
+![The original OPSAT displayed on the curved screen in XR Sim](assets/opsat.jpg)
