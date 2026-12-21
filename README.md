@@ -4,6 +4,12 @@
 
 **[Download the Windows launcher](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/latest)** · [Report a playtest issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues)
 
+## Launcher
+
+[![Double Agent VR Launcher 0.1.12 with the original Xbox disc import and Play VR button](assets/launcher/double-agent-launcher.jpg)](assets/launcher/double-agent-launcher.jpg)
+
+The Windows launcher imports your original Xbox disc image, prepares the game and opens it in OpenXR.
+
 ![Double Agent VR in Iceland, with Sam’s hands and shadow visible on the ice](assets/double-agent-vr.jpg)
 
 ## The VR playtest
@@ -41,3 +47,26 @@ You’ll need 64-bit Windows, a PCVR headset with an active OpenXR runtime, and 
 This is an early campaign build. If you hit a problem, include your mission, headset, OpenXR runtime and what you were doing. The launcher’s **Send to Discord** button makes a local diagnostics ZIP you can attach to your report. [Open an issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues/new)
 
 ![The original OPSAT displayed on the curved screen in XR Sim](assets/opsat.jpg)
+
+## Other VR mods
+
+More PCVR projects by MonsterDeadWood.
+
+| Game | What to look for |
+| --- | --- |
+| [Alone in the Dark (2008) VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR) | Tracked flashlight, item handling and stereo rendering. |
+| [American McGee’s Alice OpenXR](https://github.com/Monsterdeadwood/American-McGees-Alice-OpenXR) | Wonderland in stereo and a stained-glass launcher for campaign presets. |
+| [Assassin’s Creed 1 VR](https://discord.com/channels/747967102895390741/1561892823492595742) | Altaïr’s movement, first-person views and cinematic experiments. |
+| [Battlefield 3 VRevamp](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp) | Campaign VR, tracked weapon handling and day/night testing. |
+| [Burnout Paradise Remastered VR](https://github.com/Monsterdeadwood/BUrnOutPvr) | Stereo driving, VR camera and controller input for steering and boost. |
+| [CS:GO Legacy VR](https://github.com/Monsterdeadwood/CSGOVR) | Windows launcher, bot matches, LAN play and tracked weapon handling. |
+| Counter-Strike: Source VR | Early research into stereo rendering and head tracking. Private project. |
+| [Crysis 2 VR](https://github.com/Monsterdeadwood/C2VR) | Tracked weapon handling, telekinesis and time-of-day transitions. |
+| Insurgency VR | Early PCVR research project. Private project. |
+| [Metro 2033 (2010) VR](https://github.com/Monsterdeadwood/Metro2033VR) | The original PC release with VR weapon and physics experiments. |
+| [Rainbow Six Siege VR](https://github.com/Monsterdeadwood/SiegeVR) | Shadow Legacy PCVR alpha with a Windows launcher, solo PvE and LAN testing. |
+| [Shadowrun (2007) VR](https://github.com/Monsterdeadwood/ShadowrunVR) | Experimental OpenXR stereo, tracked weapons and controller-driven buy menus. |
+| [Star Wars: The Force Unleashed II VR](https://github.com/Monsterdeadwood/TFU2VR) | Tracked lightsabers and Force-grab experiments. |
+| [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR) | Slow, stop and reverse time from the VR controllers. |
+| [Titanfall 1 VR](https://github.com/Monsterdeadwood/Titanfall1VR) | Pilot gameplay and Titan cockpits, using the R1Delta launcher. |
+| [You Are Empty VRedux](https://github.com/Monsterdeadwood/YouAreEmptyAEVR) | A rework of the original game with an OpenXR playtest and atmospheric changes. |
