@@ -2,7 +2,7 @@
 
 **Step into Sam Fisher’s boots in the original Xbox campaign.** An OpenXR PCVR mod for *Splinter Cell: Double Agent V2*, built on the native Windows recompilation of the Xbox game.
 
-**[Download the Windows launcher](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/latest)** · [Report a playtest issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues)
+**[Download the Windows launcher 0.1.13](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/download/v0.1.13/DoubleAgentVR_Launcher_0.1.13.exe)** · [Portable ZIP and mod 0.1.8](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/tag/v0.1.13) · [Report a playtest issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues)
 
 ## Launcher
 
@@ -25,12 +25,12 @@ The Windows launcher imports your original Xbox disc image, prepares the game an
 
 ## Install and play
 
-1. Download `DoubleAgentVR_Launcher_0.1.12.exe` from the release. The ZIP also works. Extract it and open `RUN.bat`.
+1. Open `DoubleAgentVR_Launcher_0.1.13.exe` or extract the launcher ZIP and run `RUN.bat`.
 2. Select your original Xbox *Double Agent* disc image (ISO or XISO). The launcher also accepts supported archives containing the image. For a split RAR, select part 1 with all volumes in the same folder.
-3. Let the launcher download the verified V4 tools and prepare the game from your disc. First setup needs internet and space for the imported disc and generated game files.
+3. Let the launcher download the verified tools and prepare the game from your disc. First setup needs internet and space for the imported disc and generated game files.
 4. Start your PC headset’s OpenXR runtime and click **PLAY VR**.
 
-You’ll need 64-bit Windows, a PCVR headset with an active OpenXR runtime, and your own copy of the original Xbox game. The current launcher includes VR mod **0.1.7**. Existing players can use **Updates** to download the launcher and mod separately while keeping their imported disc and saves.
+You’ll need 64-bit Windows, a PCVR headset with an active OpenXR runtime, and your own copy of the original Xbox game. The current launcher includes VR mod **0.1.8**. Existing players can use **Updates** to download the launcher and mod separately while keeping their imported disc and saves.
 
 **PLAY VR** applies the graphics preset with 8192 shadow maps, softer shadow filtering, extended light distance, GTAO, TAA and 16× texture filtering.
 
