@@ -1,10 +1,17 @@
 # Splinter Cell Double Agent VR
 
-**Step into Sam Fisher’s boots in the original Xbox campaign.** An OpenXR PCVR mod for *Splinter Cell: Double Agent V2*, built on the native Windows recompilation of the Xbox game.
+Two single-player versions of *Splinter Cell: Double Agent* are available for OpenXR on Windows. Choose the build that matches your copy of the game.
 
-**[Download the Windows launcher 0.1.13](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/download/v0.1.13/DoubleAgentVR_Launcher_0.1.13.exe)** · [Portable ZIP and mod 0.1.8](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/tag/v0.1.13) · [Report a playtest issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues)
+| Game you own | Download | Setup |
+| --- | --- | --- |
+| **Original Xbox · V2** | [Windows launcher 0.1.13](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/download/v0.1.13/DoubleAgentVR_Launcher_0.1.13.exe) | [Import a disc image · Mod 0.1.8](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/tag/v0.1.13) |
+| **PC Next Gen · GOG** | [StreamPlus preview ZIP](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/download/pc-gog-streamplus-20261228/DoubleAgentPCVR_StreamPlus_20261228.zip) | [Use your SCDA-Offline folder](https://github.com/Monsterdeadwood/DoubleAgentVR/releases/tag/pc-gog-streamplus-20261228) |
 
-## Launcher
+**PC Next Gen** uses its own folder and saves. Extract the ZIP and open **RUN.bat**. If needed, drag **SCDA-Offline** onto **RUN.bat**. Back up `work/pc_vr/lab/native/profile` before updating. The JBA lobby is still slow in simulation.
+
+[Report a playtest issue](https://github.com/Monsterdeadwood/DoubleAgentVR/issues) · Please include your game version and headset.
+
+## Original Xbox V2 launcher
 
 [![Double Agent VR Launcher 0.1.12 with the original Xbox disc import and Play VR button](assets/launcher/double-agent-launcher.jpg)](assets/launcher/double-agent-launcher.jpg)
 
